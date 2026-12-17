@@ -1,0 +1,240 @@
+{
+ "offer_id": "MU6030881396",
+ "name": "Комбинезон для собак зимний утеплённый голубой пуховик, водоотталкивающий",
+ "price": "77.9",
+ "currency_code": "CNY",
+ "vat": "0",
+ "description_category_id": 17028966,
+ "type_id": 96063,
+ "weight": 200,
+ "weight_unit": "g",
+ "depth": 40,
+ "width": 380,
+ "height": 300,
+ "dimension_unit": "mm",
+ "images": [
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame1-hero.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame2-selling.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame3-structure.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame4-scene.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame5-detail.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame6-compare.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame7-family.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/frame8-original.jpg"
+ ],
+ "attributes": [
+  {
+   "id": 8229,
+   "values": [
+    {
+     "dictionary_value_id": 96063,
+     "value": "Одежда для животных"
+    }
+   ]
+  },
+  {
+   "id": 4180,
+   "values": [
+    {
+     "value": "Комбинезон для собак зимний утеплённый голубой пуховик, водоотталкивающий"
+    }
+   ]
+  },
+  {
+   "id": 9024,
+   "values": [
+    {
+     "value": "MU6030881396"
+    }
+   ]
+  },
+  {
+   "id": 4191,
+   "values": [
+    {
+     "value": "Зимний утеплённый комбинезон-пуховик для собак согревает питомца в мороз, ветер и снег. Объёмный тёплый корпус закрывает тело и лапы, сохраняя тепло на прогулке. Водоотталкивающая ткань помогает шерсти дольше оставаться сухой в снег и слякоть. Высокий ворот прикрывает шею, а мягкий крой не сковывает движения собаки. Нежный голубой цвет красиво смотрится на снегу и подходит собакам светлой и тёмной окраски. Перед покупкой измерьте длину спины, обхват груди и шеи питомца и сверьтесь с размерной сеткой. После прогулки стряхните снег и просушите комбинезон при комнатной температуре."
+    }
+   ]
+  },
+  {
+   "id": 11254,
+   "values": [
+    {
+     "value": "{\"content\": [{\"widgetName\": \"raShowcase\", \"type\": \"billboard\", \"blocks\": [{\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame1-hero.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame1-hero.jpg\", \"alt\": \"Комбинезон для собак зимний утеплённый голубой пуховик, водоотталкивающий\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Комбинезон для собак зимний утеплённый голубой пуховик, водоотталкивающий\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Зимний утеплённый комбинезон-пуховик для собак согревает питомца в мороз, ветер и снег\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}]}, {\"widgetName\": \"raShowcase\", \"type\": \"chess\", \"blocks\": [{\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame2-selling.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame2-selling.jpg\", \"alt\": \"Объёмный тёплый корпус закрывает тело и лапы, сохраняя тепло\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Объёмный тёплый корпус закрывает тело и лапы, сохраняя тепло\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Объёмный тёплый корпус закрывает тело и лапы, сохраняя тепло на прогулке\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}, {\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame3-structure.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame3-structure.jpg\", \"alt\": \"Водоотталкивающая ткань помогает шерсти дольше оставаться су\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Водоотталкивающая ткань помогает шерсти дольше оставаться су\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Водоотталкивающая ткань помогает шерсти дольше оставаться сухой в снег и слякоть\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}, {\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame4-scene.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame4-scene.jpg\", \"alt\": \"Высокий ворот прикрывает шею, а мягкий крой не сковывает дви\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Высокий ворот прикрывает шею, а мягкий крой не сковывает дви\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Высокий ворот прикрывает шею, а мягкий крой не сковывает движения собаки\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}, {\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame5-detail.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/OZON/main/batch5/6030881396/frame5-detail.jpg\", \"alt\": \"Нежный голубой цвет красиво смотрится на снегу и подходит со\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Нежный голубой цвет красиво смотрится на снегу и подходит со\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Нежный голубой цвет красиво смотрится на снегу и подходит собакам светлой и тёмной окраски\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}]}, {\"widgetName\": \"raTextBlock\", \"theme\": \"primary\", \"padding\": \"type2\", \"gapSize\": \"m\", \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Комбинезон для собак зимний утеплённый голубой пуховик, водоотталкивающий\"}], \"size\": \"size5\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Нежный голубой цвет красиво смотрится на снегу и подходит собакам светлой и тёмной окраски Перед покупкой измерьте длину спины, обхват груди и шеи питомца и сверьтесь с размерной сеткой После прогулки стряхните снег и просушите комбинезон при комнатной температуре.\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}], \"version\": 0.3}"
+    }
+   ]
+  },
+  {
+   "id": 23171,
+   "values": [
+    {
+     "value": "#комбинезон_для_собак #зимний_комбинезон #комбинезон_пуховик #голубой_комбинезон #одежда_для_собак #тёплый_комбинезон #водоотталкивающий #для_маленьких_собак"
+    }
+   ]
+  },
+  {
+   "id": 21837,
+   "complex_id": 100001,
+   "values": [
+    {
+     "value": "Комбинезон для собак зимний утеплённый голубой пуховик, водоотталкивающий"
+    }
+   ]
+  },
+  {
+   "id": 21841,
+   "complex_id": 100001,
+   "values": [
+    {
+     "value": "https://raw.githubusercontent.com/985424731/ozon7/main/batch5_redraw/6030881396/video.mp4"
+    }
+   ]
+  },
+  {
+   "id": 4383,
+   "values": [
+    {
+     "value": "200"
+    }
+   ]
+  },
+  {
+   "id": 4497,
+   "values": [
+    {
+     "value": "200"
+    }
+   ]
+  },
+  {
+   "id": 23536,
+   "values": [
+    {
+     "value": "false"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "values": [
+    {
+     "dictionary_value_id": 126745801,
+     "value": "Нет бренда"
+    }
+   ]
+  },
+  {
+   "id": 10096,
+   "values": [
+    {
+     "dictionary_value_id": 61584,
+     "value": "голубой"
+    }
+   ]
+  },
+  {
+   "id": 10097,
+   "values": [
+    {
+     "value": "Голубой"
+    }
+   ]
+  },
+  {
+   "id": 9048,
+   "values": [
+    {
+     "value": "Комбинезон для собак зимний утеплённый голубой пуховик, водоотталкивающий"
+    }
+   ]
+  },
+  {
+   "id": 4389,
+   "values": [
+    {
+     "dictionary_value_id": 90296,
+     "value": "Китай"
+    }
+   ]
+  },
+  {
+   "id": 4958,
+   "values": [
+    {
+     "dictionary_value_id": 33746,
+     "value": "Для собак"
+    }
+   ]
+  },
+  {
+   "id": 5949,
+   "values": [
+    {
+     "dictionary_value_id": 45345,
+     "value": "Комбинезон"
+    }
+   ]
+  },
+  {
+   "id": 5954,
+   "values": [
+    {
+     "dictionary_value_id": 30939,
+     "value": "Зима"
+    }
+   ]
+  },
+  {
+   "id": 5363,
+   "values": [
+    {
+     "dictionary_value_id": 41830,
+     "value": "Малый"
+    },
+    {
+     "dictionary_value_id": 41831,
+     "value": "Средний"
+    }
+   ]
+  },
+  {
+   "id": 5953,
+   "values": [
+    {
+     "dictionary_value_id": 1884,
+     "value": "Унисекс"
+    }
+   ]
+  },
+  {
+   "id": 4967,
+   "values": [
+    {
+     "dictionary_value_id": 62130,
+     "value": "Ткань"
+    }
+   ]
+  },
+  {
+   "id": 5964,
+   "values": [
+    {
+     "dictionary_value_id": 2483,
+     "value": "Водоотталкивающий материал"
+    },
+    {
+     "dictionary_value_id": 970629283,
+     "value": "С утеплением"
+    }
+   ]
+  },
+  {
+   "id": 4384,
+   "values": [
+    {
+     "value": "Комбинезон для собаки — 1 шт"
+    }
+   ]
+  }
+ ]
+}
