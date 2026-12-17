@@ -1,0 +1,128 @@
+{
+ "offer_id": "MU5491888658",
+ "name": "Игрушка интерактивная для кошек прятки мягкая морская звезда",
+ "price": "57.30",
+ "currency_code": "CNY",
+ "vat": "0",
+ "description_category_id": 17028968,
+ "type_id": 95238,
+ "weight": 366,
+ "weight_unit": "g",
+ "depth": 10,
+ "width": 400,
+ "height": 380,
+ "dimension_unit": "mm",
+ "images": [
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame1-hero.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame2-selling.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame3-structure.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame4-scene.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame5-detail.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame6-compare.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame7-family.jpg",
+  "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/orig.jpg"
+ ],
+ "attributes": [
+  {
+   "id": 8229,
+   "values": [
+    {
+     "dictionary_value_id": 95238,
+     "value": "Игрушка для животных"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "values": [
+    {
+     "value": "Нет бренда"
+    }
+   ]
+  },
+  {
+   "id": 4191,
+   "values": [
+    {
+     "value": "Интерактивная мягкая игрушка в форме морской звезды превращает пол в игровую площадку для кошки. Светло-голубая поверхность с ярким морским рисунком привлекает внимание, а спрятанные элементы игры прятки побуждают питомца следить, прижиматься лапой и ловить движение. Присоски помогают фиксировать игрушку на гладком полу, чтобы она не уезжала во время активных прыжков. Большая плоская форма удобна для котят и взрослых кошек, которые любят охотиться из засады и играть лёжа. Игрушка занимает кошку дома, помогает расходовать энергию и уменьшает скуку в отсутствие хозяев. Перед игрой закрепите присоски на чистой сухой поверхности и проверьте целостность материала. Не оставляйте питомца с повреждённой игрушкой без присмотра и убирайте её после активных игр, если кошка склонна грызть ткань. Периодически очищайте поверхность от шерсти мягкой щёткой. Яркая морская тема красиво выглядит в детской и гостиной, а совместная игра с хозяином делает вечер дома веселее для всей семьи."
+    }
+   ]
+  },
+  {
+   "id": 11254,
+   "values": [
+    {
+     "value": "{\"content\": [{\"widgetName\": \"raShowcase\", \"type\": \"billboard\", \"blocks\": [{\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame1-hero.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame1-hero.jpg\", \"alt\": \"Игрушка интерактивная для кошек прятки мягкая морская звезда\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Игрушка интерактивная для кошек прятки мягкая морская звезда\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Интерактивная мягкая игрушка в форме морской звезды превращает пол в игровую площадку для кошки\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}]}, {\"widgetName\": \"raShowcase\", \"type\": \"chess\", \"blocks\": [{\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame2-selling.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame2-selling.jpg\", \"alt\": \"Светло-голубая поверхность с ярким морским рисунком привлека\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Светло-голубая поверхность с ярким морским рисунком привлека\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Светло-голубая поверхность с ярким морским рисунком привлекает внимание, а спрятанные элементы игры прятки побуждают питомца следить, прижиматься лапой и ловить движение\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}, {\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame3-structure.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame3-structure.jpg\", \"alt\": \"Присоски помогают фиксировать игрушку на гладком полу, чтобы\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Присоски помогают фиксировать игрушку на гладком полу, чтобы\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Присоски помогают фиксировать игрушку на гладком полу, чтобы она не уезжала во время активных прыжков\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}, {\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame4-scene.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame4-scene.jpg\", \"alt\": \"Большая плоская форма удобна для котят и взрослых кошек, кот\", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Большая плоская форма удобна для котят и взрослых кошек, кот\"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Большая плоская форма удобна для котят и взрослых кошек, которые любят охотиться из засады и играть лёжа\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}, {\"imgLink\": \"\", \"img\": {\"src\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame5-detail.jpg\", \"srcMobile\": \"https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/frame5-detail.jpg\", \"alt\": \"Игрушка занимает кошку дома, помогает расходовать энергию и \", \"position\": \"width_full\", \"positionMobile\": \"width_full\"}, \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Игрушка занимает кошку дома, помогает расходовать энергию и \"}], \"size\": \"size4\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Игрушка занимает кошку дома, помогает расходовать энергию и уменьшает скуку в отсутствие хозяев\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}]}, {\"widgetName\": \"raTextBlock\", \"theme\": \"primary\", \"padding\": \"type2\", \"gapSize\": \"m\", \"title\": {\"items\": [{\"type\": \"text\", \"content\": \"Игрушка интерактивная для кошек прятки мягкая морская звезда\"}], \"size\": \"size5\", \"align\": \"left\", \"color\": \"color1\"}, \"text\": {\"items\": [{\"type\": \"text\", \"content\": \"Игрушка занимает кошку дома, помогает расходовать энергию и уменьшает скуку в отсутствие хозяев Перед игрой закрепите присоски на чистой сухой поверхности и проверьте целостность материала Не оставляйте питомца с повреждённой игрушкой без присмотра и убирайте её после активных игр, если кошка склонна грызть ткань\"}], \"size\": \"size2\", \"align\": \"left\", \"color\": \"color1\"}}], \"version\": 0.3}"
+    }
+   ]
+  },
+  {
+   "id": 23171,
+   "values": [
+    {
+     "value": "#игрушка_для_кошек #интерактивная_игрушка #игра_прятки #морская_звезда #мягкая_игрушка_кошке #для_котят #активная_кошка #игры_с_кошкой #игрушка_на_присосках #для_кошек #домашние_игры #подарок_кошке"
+    }
+   ]
+  },
+  {
+   "id": 21837,
+   "complex_id": 100001,
+   "values": [
+    {
+     "value": "Игрушка интерактивная для кошек прятки мягкая морская звезда"
+    }
+   ]
+  },
+  {
+   "id": 21841,
+   "complex_id": 100001,
+   "values": [
+    {
+     "value": "https://raw.githubusercontent.com/985424731/ozon7/main/batch7/5491888658/video.mp4"
+    }
+   ]
+  },
+  {
+   "id": 4497,
+   "values": [
+    {
+     "value": "366"
+    }
+   ]
+  },
+  {
+   "id": 4389,
+   "values": [
+    {
+     "dictionary_value_id": 90296,
+     "value": "Китай"
+    }
+   ]
+  },
+  {
+   "id": 9048,
+   "values": [
+    {
+     "value": "Игрушка интерактивная для кошек прятки мягкая морская звезда"
+    }
+   ]
+  },
+  {
+   "id": 4958,
+   "values": [
+    {
+     "dictionary_value_id": 33754,
+     "value": "Для кошек"
+    }
+   ]
+  },
+  {
+   "id": 8962,
+   "values": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ]
+}
